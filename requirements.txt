@@ -1,0 +1,9 @@
+VSCODE IDE
+PYTHON
+TKINTER
+Anaconda environment distributor
+matplotlib
+pyserial
+pyttsx3
+joblib
+scikit-learn

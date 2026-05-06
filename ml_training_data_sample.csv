@@ -1,0 +1,401 @@
+Temperature_C,Humidity_Percent,CO2_ppm,THI,Comfort_Status
+29.9,40.0,670,76.6,Mild Stress
+27.0,80.8,1004,78.2,Moderate Stress
+37.4,60.1,1147,90.3,Severe Stress
+31.9,83.6,1113,86.6,Moderate Stress
+30.8,87.2,490,85.4,Moderate Stress
+30.1,31.7,768,75.6,Mild Stress
+24.5,81.0,615,74.2,Mild Stress
+36.7,61.9,1346,89.7,Severe Stress
+37.6,69.9,799,92.8,Severe Stress
+24.5,64.7,1035,72.6,Mild Stress
+21.2,90.0,1207,69.5,Comfortable
+31.9,40.7,799,79.2,Moderate Stress
+32.3,71.9,654,85.2,Moderate Stress
+27.9,36.9,795,73.8,Mild Stress
+33.1,81.5,654,88.2,Severe Stress
+19.8,78.0,866,66.5,Comfortable
+37.1,49.6,861,87.5,Moderate Stress
+38.6,83.3,1312,97.5,Severe Stress
+17.0,39.8,1084,61.1,Comfortable
+19.5,92.6,843,66.7,Comfortable
+21.4,76.1,303,68.9,Comfortable
+27.6,54.3,1289,75.7,Mild Stress
+31.2,74.1,851,83.9,Moderate Stress
+30.3,42.5,804,77.5,Mild Stress
+16.1,51.7,567,60.2,Comfortable
+39.3,54.9,997,91.6,Severe Stress
+31.0,58.1,359,80.9,Moderate Stress
+29.8,62.1,700,79.9,Moderate Stress
+25.0,77.4,940,74.6,Mild Stress
+38.2,68.8,916,93.4,Severe Stress
+29.9,52.0,574,78.5,Moderate Stress
+18.5,41.9,1247,63.0,Comfortable
+33.5,45.8,1054,82.1,Moderate Stress
+36.3,85.3,1424,94.2,Severe Stress
+26.9,80.6,1351,78.0,Mild Stress
+25.5,78.2,616,75.5,Mild Stress
+21.9,35.0,885,66.6,Comfortable
+30.3,68.2,1012,81.5,Moderate Stress
+20.6,83.1,1242,68.1,Comfortable
+25.9,59.9,459,74.1,Mild Stress
+26.3,65.7,543,75.3,Mild Stress
+34.1,41.9,987,82.1,Moderate Stress
+23.1,93.1,1127,73.0,Mild Stress
+28.2,50.0,751,76.0,Mild Stress
+39.5,74.6,504,96.8,Severe Stress
+34.4,92.7,902,92.5,Severe Stress
+23.8,73.2,1166,72.4,Mild Stress
+23.7,91.2,881,73.9,Mild Stress
+20.7,88.9,976,68.6,Comfortable
+33.0,37.7,533,80.0,Moderate Stress
+31.2,62.4,1427,81.9,Moderate Stress
+32.2,89.9,571,88.2,Severe Stress
+37.0,87.9,360,95.9,Severe Stress
+28.8,84.7,1370,81.7,Moderate Stress
+38.8,44.5,715,88.5,Severe Stress
+16.9,70.9,409,61.7,Comfortable
+37.3,66.6,1234,91.6,Severe Stress
+38.2,84.1,1258,97.0,Severe Stress
+36.9,60.1,1034,89.5,Severe Stress
+21.2,34.2,343,65.8,Comfortable
+36.2,60.5,1065,88.7,Severe Stress
+23.3,75.7,854,71.8,Comfortable
+37.4,83.3,1175,95.5,Severe Stress
+17.8,58.3,1229,62.7,Comfortable
+36.5,47.0,911,86.1,Moderate Stress
+20.6,72.9,1116,67.4,Comfortable
+18.8,79.6,1404,65.0,Comfortable
+31.3,74.7,633,84.1,Moderate Stress
+33.5,77.1,1444,88.0,Moderate Stress
+35.4,84.9,979,92.6,Severe Stress
+39.0,74.4,957,96.0,Severe Stress
+19.1,54.7,1440,64.3,Comfortable
+18.6,39.1,1449,63.0,Comfortable
+37.9,43.1,567,87.0,Moderate Stress
+35.7,69.4,663,89.8,Severe Stress
+24.2,79.6,1475,73.6,Mild Stress
+37.9,52.6,866,89.2,Severe Stress
+36.7,87.7,1175,95.3,Severe Stress
+34.5,43.9,753,83.0,Moderate Stress
+26.9,43.0,888,73.4,Mild Stress
+39.0,69.0,1454,94.7,Severe Stress
+39.2,66.6,798,94.4,Severe Stress
+35.9,46.8,437,85.3,Moderate Stress
+24.7,73.1,611,73.7,Mild Stress
+16.0,68.8,1007,60.3,Comfortable
+39.3,89.1,974,100.1,Severe Stress
+32.3,89.0,635,88.2,Severe Stress
+17.6,30.8,882,61.5,Comfortable
+27.0,59.6,1065,75.6,Mild Stress
+20.5,62.8,354,66.7,Comfortable
+34.4,84.0,713,90.8,Severe Stress
+36.9,47.2,1294,86.7,Moderate Stress
+16.5,77.3,523,61.2,Comfortable
+35.1,83.5,1265,91.8,Severe Stress
+27.7,50.2,1225,75.3,Mild Stress
+31.8,39.0,920,78.8,Moderate Stress
+25.3,76.6,505,75.0,Mild Stress
+25.8,78.4,1063,76.0,Mild Stress
+28.7,94.3,509,82.9,Moderate Stress
+26.8,72.3,869,76.9,Mild Stress
+17.1,46.1,1442,61.4,Comfortable
+16.4,68.0,1329,60.9,Comfortable
+35.9,46.2,1234,85.2,Moderate Stress
+22.4,53.5,919,68.7,Comfortable
+23.9,91.2,1184,74.2,Mild Stress
+27.7,65.1,1378,77.3,Mild Stress
+23.3,31.8,834,68.0,Comfortable
+27.9,83.5,830,80.0,Moderate Stress
+25.2,80.0,1160,75.2,Mild Stress
+28.8,30.8,1384,74.0,Mild Stress
+17.3,33.1,524,61.2,Comfortable
+29.8,65.5,1426,80.4,Moderate Stress
+23.5,75.0,464,72.1,Mild Stress
+33.7,74.8,883,87.9,Moderate Stress
+35.6,91.0,571,94.2,Severe Stress
+21.0,55.7,914,66.9,Comfortable
+24.4,90.6,686,75.0,Mild Stress
+22.7,45.0,694,68.4,Comfortable
+38.3,94.8,422,99.7,Severe Stress
+36.9,64.5,540,90.5,Severe Stress
+39.6,68.7,1360,95.5,Severe Stress
+36.2,85.4,638,94.0,Severe Stress
+24.0,81.2,963,73.4,Mild Stress
+35.7,88.3,1183,93.8,Severe Stress
+22.7,67.8,1269,70.2,Comfortable
+38.2,67.4,834,93.1,Severe Stress
+28.4,59.6,836,77.5,Mild Stress
+21.2,42.4,1218,66.3,Comfortable
+25.0,34.3,1461,70.1,Comfortable
+17.3,44.4,798,61.6,Comfortable
+26.2,82.6,685,77.1,Mild Stress
+33.3,65.5,802,85.5,Moderate Stress
+38.8,53.6,411,90.7,Severe Stress
+26.2,73.7,399,76.1,Mild Stress
+39.1,56.9,676,91.9,Severe Stress
+34.1,89.2,471,91.3,Severe Stress
+28.8,34.8,1332,74.6,Mild Stress
+27.8,59.7,418,76.7,Mild Stress
+33.0,33.1,1197,79.1,Moderate Stress
+16.5,81.5,1465,61.3,Comfortable
+19.3,34.9,305,63.6,Comfortable
+18.7,33.0,1273,62.8,Comfortable
+34.9,72.0,1286,89.1,Severe Stress
+28.9,55.4,1262,77.6,Mild Stress
+29.6,94.7,688,84.5,Moderate Stress
+29.6,64.7,1156,80.0,Moderate Stress
+29.7,31.3,851,75.1,Mild Stress
+31.2,37.6,392,77.8,Mild Stress
+30.7,62.2,1346,81.2,Moderate Stress
+25.8,87.4,1049,77.0,Mild Stress
+22.4,93.0,1486,71.8,Comfortable
+20.3,51.2,1076,65.7,Comfortable
+34.5,89.2,1484,92.0,Severe Stress
+38.0,63.2,1468,91.8,Severe Stress
+37.2,54.8,886,88.8,Severe Stress
+17.9,88.5,689,63.8,Comfortable
+32.3,33.2,1273,78.3,Moderate Stress
+25.2,72.6,616,74.4,Mild Stress
+32.8,36.0,774,79.4,Moderate Stress
+22.3,45.0,879,67.9,Comfortable
+38.2,69.9,1316,93.7,Severe Stress
+25.7,73.2,1066,75.3,Mild Stress
+39.7,61.4,888,93.8,Severe Stress
+28.2,71.5,1095,78.9,Moderate Stress
+15.2,83.1,913,59.2,Comfortable
+26.9,71.4,650,76.9,Mild Stress
+35.1,92.2,1401,93.6,Severe Stress
+29.5,70.3,1267,80.7,Moderate Stress
+25.1,71.6,892,74.2,Mild Stress
+35.4,83.8,549,92.4,Severe Stress
+40.0,58.8,1021,93.6,Severe Stress
+21.1,72.6,311,68.2,Comfortable
+32.2,44.4,1066,80.2,Moderate Stress
+25.6,75.5,1408,75.4,Mild Stress
+22.4,68.3,1178,69.8,Comfortable
+26.1,75.1,359,76.1,Mild Stress
+31.9,70.3,546,84.3,Moderate Stress
+21.6,87.8,1433,70.0,Comfortable
+24.1,91.7,366,74.6,Mild Stress
+15.6,77.9,980,59.8,Comfortable
+26.3,88.4,1211,78.0,Mild Stress
+19.2,61.6,737,64.8,Comfortable
+33.9,92.5,1239,91.6,Severe Stress
+33.2,88.0,1338,89.5,Severe Stress
+37.1,73.1,978,92.7,Severe Stress
+36.1,50.0,1114,86.3,Moderate Stress
+39.3,78.9,1478,97.5,Severe Stress
+22.9,46.9,943,68.8,Comfortable
+30.6,68.6,398,82.1,Moderate Stress
+35.0,72.2,641,89.3,Severe Stress
+37.6,65.8,964,91.8,Severe Stress
+27.7,40.1,1287,74.0,Mild Stress
+21.2,68.6,467,68.1,Comfortable
+16.8,45.5,1294,61.0,Comfortable
+28.7,51.1,1386,76.8,Mild Stress
+35.2,87.4,776,92.8,Severe Stress
+19.1,53.1,846,64.2,Comfortable
+25.4,71.5,1319,74.6,Mild Stress
+31.0,93.5,1269,86.7,Moderate Stress
+28.6,79.2,1203,80.6,Moderate Stress
+27.0,64.1,1078,76.1,Mild Stress
+33.3,37.7,360,80.3,Moderate Stress
+33.3,59.8,1033,84.4,Moderate Stress
+27.7,85.0,1443,79.9,Moderate Stress
+37.9,30.8,1370,84.2,Moderate Stress
+34.5,37.3,606,81.7,Moderate Stress
+33.7,46.2,1246,82.4,Moderate Stress
+36.6,78.3,1449,93.1,Severe Stress
+19.5,46.9,970,64.4,Comfortable
+35.7,89.2,1053,94.0,Severe Stress
+36.6,30.8,1147,82.7,Moderate Stress
+26.7,82.2,1261,77.9,Mild Stress
+22.0,59.3,1251,68.6,Comfortable
+31.5,31.0,1389,77.0,Mild Stress
+24.3,79.6,1475,73.7,Mild Stress
+29.3,39.7,971,75.9,Mild Stress
+20.7,32.1,946,65.1,Comfortable
+17.8,91.4,605,63.8,Comfortable
+23.7,57.8,1058,70.8,Comfortable
+33.0,82.3,1437,88.1,Severe Stress
+38.9,34.5,1252,86.2,Moderate Stress
+36.7,83.3,328,94.4,Severe Stress
+26.5,37.6,615,72.3,Mild Stress
+22.9,78.3,679,71.4,Comfortable
+27.6,88.5,1470,80.2,Moderate Stress
+23.6,77.6,512,72.4,Mild Stress
+31.0,74.0,440,83.5,Moderate Stress
+25.5,52.2,1057,72.7,Mild Stress
+26.4,49.6,1087,73.6,Mild Stress
+37.8,58.8,351,90.5,Severe Stress
+20.4,79.6,509,67.5,Comfortable
+35.3,67.4,1206,88.8,Severe Stress
+26.6,66.6,1486,75.9,Mild Stress
+15.4,64.7,861,59.4,Comfortable
+38.2,46.5,1226,88.2,Severe Stress
+18.8,40.4,1164,63.3,Comfortable
+39.3,36.5,793,87.1,Moderate Stress
+17.1,76.8,1300,62.2,Comfortable
+24.2,81.8,846,73.8,Mild Stress
+34.7,34.8,1281,81.4,Moderate Stress
+26.0,60.5,920,74.3,Mild Stress
+38.7,44.1,1265,88.2,Severe Stress
+36.1,67.1,1097,89.9,Severe Stress
+26.8,88.2,842,78.8,Moderate Stress
+24.5,93.7,1006,75.5,Mild Stress
+31.6,38.5,897,78.4,Moderate Stress
+24.4,92.2,1241,75.2,Mild Stress
+33.7,81.8,1417,89.2,Severe Stress
+26.7,47.4,807,73.7,Mild Stress
+39.5,72.3,664,96.2,Severe Stress
+20.9,51.8,1406,66.5,Comfortable
+20.4,38.6,1469,65.1,Comfortable
+26.2,74.2,1005,76.2,Mild Stress
+37.6,61.5,1388,90.9,Severe Stress
+24.9,69.0,315,73.6,Mild Stress
+32.6,58.0,637,83.1,Moderate Stress
+28.8,89.4,1158,82.3,Moderate Stress
+26.2,63.4,1195,74.9,Mild Stress
+17.7,31.7,938,61.7,Comfortable
+17.3,57.5,866,61.9,Comfortable
+32.5,77.8,951,86.5,Moderate Stress
+22.6,43.7,1487,68.1,Comfortable
+26.5,77.6,1021,77.0,Mild Stress
+26.6,85.4,485,78.1,Moderate Stress
+15.2,76.0,420,59.2,Comfortable
+21.0,45.7,1461,66.3,Comfortable
+27.5,72.5,991,77.9,Mild Stress
+29.0,92.3,774,83.1,Moderate Stress
+26.2,90.1,1456,78.0,Mild Stress
+32.3,52.8,521,81.8,Moderate Stress
+31.5,31.7,330,77.2,Mild Stress
+29.7,51.9,960,78.2,Moderate Stress
+17.3,36.3,1004,61.3,Comfortable
+35.6,81.5,923,92.2,Severe Stress
+22.6,70.4,503,70.3,Comfortable
+26.5,73.3,1252,76.5,Mild Stress
+24.4,87.9,1218,74.7,Mild Stress
+35.9,73.5,605,91.0,Severe Stress
+36.5,35.6,505,83.6,Moderate Stress
+31.5,74.2,352,84.3,Moderate Stress
+30.2,58.2,409,79.8,Moderate Stress
+33.7,49.2,411,83.0,Moderate Stress
+18.8,82.7,922,65.1,Comfortable
+28.9,61.8,587,78.6,Moderate Stress
+34.2,57.5,1123,85.2,Moderate Stress
+29.8,55.3,739,78.8,Moderate Stress
+20.6,34.5,382,65.1,Comfortable
+22.7,88.4,381,71.9,Comfortable
+21.3,35.3,339,65.9,Comfortable
+30.7,54.4,454,79.9,Moderate Stress
+36.7,61.8,965,89.6,Severe Stress
+17.5,80.2,547,62.9,Comfortable
+20.5,51.1,414,66.0,Comfortable
+22.1,58.5,1412,68.6,Comfortable
+21.9,71.3,1047,69.3,Comfortable
+22.0,91.8,1163,71.0,Comfortable
+25.4,43.4,1160,71.6,Comfortable
+26.8,32.4,691,72.0,Mild Stress
+15.7,85.3,672,60.1,Comfortable
+29.4,82.0,1399,82.3,Moderate Stress
+28.9,38.7,797,75.2,Mild Stress
+23.5,80.0,1112,72.5,Mild Stress
+38.6,91.7,761,99.5,Severe Stress
+21.6,35.3,791,66.3,Comfortable
+34.5,91.0,1366,92.3,Severe Stress
+38.8,30.1,1070,85.0,Moderate Stress
+32.7,93.7,303,89.7,Severe Stress
+23.5,81.2,847,72.6,Mild Stress
+30.2,91.3,863,85.0,Moderate Stress
+39.8,55.8,717,92.5,Severe Stress
+35.5,78.3,1138,91.4,Severe Stress
+33.7,85.2,323,89.8,Severe Stress
+29.1,32.1,944,74.5,Mild Stress
+38.1,58.3,431,90.8,Severe Stress
+28.0,74.5,647,79.0,Moderate Stress
+36.5,70.1,1044,91.2,Severe Stress
+26.0,94.6,785,78.2,Moderate Stress
+38.1,61.1,1271,91.5,Severe Stress
+15.1,76.9,839,59.0,Comfortable
+25.6,80.5,786,75.9,Mild Stress
+22.5,65.6,300,69.8,Comfortable
+25.2,49.5,676,72.0,Mild Stress
+31.0,60.9,1034,81.4,Moderate Stress
+35.0,78.0,1268,90.5,Severe Stress
+16.3,95.0,330,61.2,Comfortable
+29.0,68.6,878,79.7,Moderate Stress
+25.3,84.8,773,75.9,Mild Stress
+39.4,76.5,1088,97.1,Severe Stress
+28.6,50.9,463,76.6,Mild Stress
+15.7,51.8,1128,59.7,Comfortable
+28.6,81.4,1036,80.9,Moderate Stress
+36.0,40.0,1038,84.0,Moderate Stress
+36.0,61.4,1341,88.6,Severe Stress
+17.0,49.1,1040,61.3,Comfortable
+32.5,43.4,319,80.4,Moderate Stress
+21.7,81.2,521,69.7,Comfortable
+28.1,64.3,1040,77.8,Mild Stress
+35.0,88.8,615,92.7,Severe Stress
+22.7,95.0,1280,72.5,Mild Stress
+33.6,50.0,978,83.0,Moderate Stress
+24.7,66.5,836,73.1,Mild Stress
+26.4,45.6,1494,73.1,Mild Stress
+26.0,75.4,548,76.0,Mild Stress
+27.5,62.1,464,76.6,Mild Stress
+33.3,36.7,941,80.1,Moderate Stress
+33.8,40.7,1126,81.5,Moderate Stress
+32.8,90.8,745,89.4,Severe Stress
+28.9,56.5,353,77.8,Mild Stress
+25.8,94.7,669,77.8,Mild Stress
+29.3,60.7,652,79.0,Moderate Stress
+28.8,69.0,883,79.4,Moderate Stress
+23.1,46.0,477,69.0,Comfortable
+39.3,45.3,1189,89.3,Severe Stress
+16.7,72.1,325,61.4,Comfortable
+21.1,39.1,509,66.0,Comfortable
+37.8,56.5,1223,90.0,Severe Stress
+31.5,72.5,340,84.1,Moderate Stress
+18.2,73.5,1455,63.8,Comfortable
+27.4,32.4,1328,72.6,Mild Stress
+24.6,32.5,1263,69.5,Comfortable
+16.7,34.4,781,60.6,Comfortable
+36.4,72.9,770,91.6,Severe Stress
+36.2,82.4,639,93.4,Severe Stress
+37.8,31.8,1020,84.3,Moderate Stress
+29.9,47.3,1484,77.8,Mild Stress
+26.9,33.0,452,72.2,Mild Stress
+39.0,49.7,860,90.0,Severe Stress
+35.9,84.4,1029,93.3,Severe Stress
+24.1,34.5,976,69.1,Comfortable
+34.5,69.7,567,88.1,Severe Stress
+15.2,70.4,1453,59.1,Comfortable
+32.5,82.8,474,87.4,Moderate Stress
+25.8,89.2,413,77.2,Mild Stress
+17.9,34.2,1307,62.0,Comfortable
+29.8,63.8,1211,80.1,Moderate Stress
+23.8,63.1,1398,71.4,Comfortable
+31.4,94.8,831,87.6,Moderate Stress
+28.0,39.7,1355,74.3,Mild Stress
+36.5,30.8,394,82.6,Moderate Stress
+39.5,84.9,512,99.4,Severe Stress
+36.9,85.4,1037,95.2,Severe Stress
+17.3,91.9,781,62.9,Comfortable
+35.2,36.0,979,82.2,Moderate Stress
+34.5,61.7,662,86.5,Moderate Stress
+33.6,87.9,1055,90.2,Severe Stress
+37.7,58.0,597,90.2,Severe Stress
+18.9,48.3,731,63.7,Comfortable
+33.1,90.5,1120,89.8,Severe Stress
+35.0,69.9,406,88.9,Severe Stress
+16.1,33.5,898,59.9,Comfortable
+26.1,45.3,1042,72.7,Mild Stress
+34.7,87.4,1228,91.9,Severe Stress
+31.3,63.4,318,82.2,Moderate Stress
+25.4,65.7,1264,74.0,Mild Stress
+31.4,44.4,757,79.2,Moderate Stress
+32.5,38.6,599,79.5,Moderate Stress
+33.4,72.5,806,87.0,Moderate Stress
+38.7,80.7,453,97.0,Severe Stress
+38.3,46.8,340,88.4,Severe Stress
+28.8,36.1,532,74.8,Mild Stress
